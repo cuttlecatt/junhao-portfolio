@@ -1,0 +1,464 @@
+{
+ "W": 1920,
+ "H": 1080,
+ "layers": [
+  {
+   "name": "图层 3",
+   "psd": 2,
+   "shadows": [],
+   "file": "layers/00-L02.webp",
+   "left": 0,
+   "top": 0,
+   "w": 1920,
+   "h": 1080,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 11",
+   "psd": 3,
+   "shadows": [],
+   "file": "layers/01-L03.webp",
+   "left": 0,
+   "top": -1,
+   "w": 1920,
+   "h": 1081,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 12",
+   "psd": 4,
+   "shadows": [
+    {
+     "file": "layers/02-L04-shadow0.webp",
+     "left": 455,
+     "top": -27,
+     "w": 1011,
+     "h": 1134,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/02-L04.webp",
+   "left": 455,
+   "top": -27,
+   "w": 1011,
+   "h": 1134,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 14",
+   "psd": 6,
+   "shadows": [
+    {
+     "file": "layers/03-L06-shadow0.webp",
+     "left": 19,
+     "top": 247,
+     "w": 1871,
+     "h": 795,
+     "blend": "multiply"
+    },
+    {
+     "file": "layers/03-L06-shadow1.webp",
+     "left": 19,
+     "top": 247,
+     "w": 1871,
+     "h": 795,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/03-L06.webp",
+   "left": 19,
+   "top": 247,
+   "w": 1871,
+   "h": 795,
+   "blend": "normal"
+  },
+  {
+   "name": "CVA",
+   "psd": 8,
+   "shadows": [],
+   "file": "layers/04-L08.png",
+   "left": 46,
+   "top": 103,
+   "w": 149,
+   "h": 196,
+   "blend": "normal"
+  },
+  {
+   "name": "BARTLETT                   DESIGN",
+   "psd": 9,
+   "shadows": [],
+   "file": "layers/05-L09.png",
+   "left": 1080,
+   "top": 166,
+   "w": 604,
+   "h": 40,
+   "blend": "normal"
+  },
+  {
+   "name": "MONDRAIN",
+   "psd": 10,
+   "shadows": [],
+   "file": "layers/06-L10.png",
+   "left": 353,
+   "top": 257,
+   "w": 208,
+   "h": 42,
+   "blend": "normal"
+  },
+  {
+   "name": "JUNHAO LIANG 拷贝",
+   "psd": 11,
+   "shadows": [],
+   "file": "layers/07-L11.png",
+   "left": 545,
+   "top": 116,
+   "w": 634,
+   "h": 42,
+   "blend": "normal"
+  },
+  {
+   "name": "JUNHAO LIANG",
+   "psd": 12,
+   "shadows": [],
+   "file": "layers/08-L12.png",
+   "left": 529,
+   "top": 103,
+   "w": 634,
+   "h": 44,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 14 拷贝",
+   "psd": 13,
+   "shadows": [
+    {
+     "file": "layers/09-L13-shadow0.webp",
+     "left": 19,
+     "top": 268,
+     "w": 1871,
+     "h": 795,
+     "blend": "multiply"
+    },
+    {
+     "file": "layers/09-L13-shadow1.webp",
+     "left": 19,
+     "top": 268,
+     "w": 1871,
+     "h": 795,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/09-L13.webp",
+   "left": 19,
+   "top": 268,
+   "w": 1871,
+   "h": 795,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 7",
+   "psd": 14,
+   "shadows": [],
+   "file": "layers/10-L14.png",
+   "left": 1201,
+   "top": -71,
+   "w": 352,
+   "h": 349,
+   "blend": "normal"
+  },
+  {
+   "name": "BESTFIELD                   DAYDREAMER",
+   "psd": 15,
+   "shadows": [],
+   "file": "layers/11-L15.png",
+   "left": 1239,
+   "top": 257,
+   "w": 624,
+   "h": 42,
+   "blend": "normal"
+  },
+  {
+   "name": "UCL",
+   "psd": 16,
+   "shadows": [],
+   "file": "layers/12-L16.png",
+   "left": 1711,
+   "top": 35,
+   "w": 152,
+   "h": 195,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 14 拷贝 2",
+   "psd": 17,
+   "shadows": [
+    {
+     "file": "layers/13-L17-shadow0.webp",
+     "left": 19,
+     "top": 288,
+     "w": 1871,
+     "h": 795,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/13-L17.webp",
+   "left": 19,
+   "top": 288,
+   "w": 1871,
+   "h": 795,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 16",
+   "psd": 18,
+   "shadows": [],
+   "file": "layers/14-L18.webp",
+   "left": 46,
+   "top": 274,
+   "w": 1817,
+   "h": 782,
+   "blend": "multiply"
+  },
+  {
+   "name": "图层 8",
+   "psd": 20,
+   "shadows": [],
+   "file": "layers/15-L20.png",
+   "left": 184,
+   "top": 35,
+   "w": 279,
+   "h": 280,
+   "blend": "normal"
+  },
+  {
+   "name": "PORTFOLIO",
+   "psd": 21,
+   "shadows": [],
+   "file": "layers/16-L21.png",
+   "left": 46,
+   "top": 38,
+   "w": 816,
+   "h": 42,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 5",
+   "psd": 25,
+   "shadows": [],
+   "file": "layers/17-L25.png",
+   "left": 46,
+   "top": 315,
+   "w": 873,
+   "h": 680,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 5 拷贝",
+   "psd": 26,
+   "shadows": [],
+   "file": "layers/18-L26.png",
+   "left": 46,
+   "top": 315,
+   "w": 873,
+   "h": 680,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 6",
+   "psd": 27,
+   "shadows": [],
+   "file": "layers/19-L27.png",
+   "left": 960,
+   "top": 315,
+   "w": 874,
+   "h": 680,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 6 拷贝",
+   "psd": 28,
+   "shadows": [],
+   "file": "layers/20-L28.png",
+   "left": 960,
+   "top": 315,
+   "w": 874,
+   "h": 680,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 31",
+   "psd": 29,
+   "shadows": [],
+   "file": "layers/21-L29.webp",
+   "left": 121,
+   "top": 403,
+   "w": 1575,
+   "h": 624,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 9",
+   "psd": 30,
+   "shadows": [
+    {
+     "file": "layers/22-L30-shadow0.webp",
+     "left": 538,
+     "top": 308,
+     "w": 309,
+     "h": 295,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/22-L30.png",
+   "left": 538,
+   "top": 308,
+   "w": 309,
+   "h": 295,
+   "blend": "normal"
+  },
+  {
+   "name": "ChatGPT 图像 2026年12月8日 17_39_14",
+   "psd": 32,
+   "shadows": [
+    {
+     "file": "layers/23-L32-shadow0.webp",
+     "left": 764,
+     "top": 629,
+     "w": 275,
+     "h": 308,
+     "blend": "multiply"
+    },
+    {
+     "file": "layers/23-L32-shadow1.webp",
+     "left": 764,
+     "top": 629,
+     "w": 275,
+     "h": 308,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/23-L32.png",
+   "left": 764,
+   "top": 629,
+   "w": 275,
+   "h": 308,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 10",
+   "psd": 34,
+   "shadows": [
+    {
+     "file": "layers/24-L34-shadow0.webp",
+     "left": 1627,
+     "top": 308,
+     "w": 289,
+     "h": 281,
+     "blend": "multiply"
+    },
+    {
+     "file": "layers/24-L34-shadow1.webp",
+     "left": 1627,
+     "top": 308,
+     "w": 289,
+     "h": 281,
+     "blend": "multiply"
+    }
+   ],
+   "file": "layers/24-L34.png",
+   "left": 1627,
+   "top": 308,
+   "w": 289,
+   "h": 281,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 26",
+   "psd": 36,
+   "shadows": [],
+   "file": "layers/25-L36.png",
+   "left": 1711,
+   "top": 932,
+   "w": 305,
+   "h": 158,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 27",
+   "psd": 37,
+   "shadows": [],
+   "file": "layers/26-L37.png",
+   "left": 901,
+   "top": 645,
+   "w": 384,
+   "h": 325,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 29",
+   "psd": 38,
+   "shadows": [],
+   "file": "layers/27-L38.png",
+   "left": -103,
+   "top": 201,
+   "w": 520,
+   "h": 431,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 28",
+   "psd": 39,
+   "shadows": [],
+   "file": "layers/28-L39.png",
+   "left": 1397,
+   "top": 580,
+   "w": 80,
+   "h": 65,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 30",
+   "psd": 40,
+   "shadows": [],
+   "file": "layers/29-L40.png",
+   "left": 353,
+   "top": 884,
+   "w": 461,
+   "h": 449,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 32",
+   "psd": 41,
+   "shadows": [],
+   "file": "layers/30-L41.png",
+   "left": 774,
+   "top": 285,
+   "w": 171,
+   "h": 126,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 34",
+   "psd": 42,
+   "shadows": [],
+   "file": "layers/31-L42.png",
+   "left": 1537,
+   "top": 289,
+   "w": 204,
+   "h": 133,
+   "blend": "normal"
+  },
+  {
+   "name": "图层 33",
+   "psd": 43,
+   "shadows": [],
+   "file": "layers/32-L43.png",
+   "left": 646,
+   "top": 637,
+   "w": 178,
+   "h": 78,
+   "blend": "normal"
+  }
+ ]
+}
