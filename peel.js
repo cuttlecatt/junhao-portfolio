@@ -17,7 +17,7 @@
     el = group.find(e => !e.classList.contains('sh')); ({ W, H, PIV, DEEP } = c);
     FMAX = W / 2 * AX[0] + H / 2 * AX[1]; tex = c.tex; texReady = c.ready;
   }
-  const page = () => { const h = location.hash.slice(1); return STICKERS[h] ? h : ''; };
+  const page = () => { const h = location.hash.slice(1); return document.getElementById('pg-'+h)?.classList.contains('pg') ? h : ''; };
   let shown = page();
   showPage(shown, true);
 
@@ -205,7 +205,7 @@
     const want = page(); if (want === shown) return;
     busy = true;
     try {
-      if (!gl || reduce || (want && shown)) showPage(want);
+      if (!gl || reduce || (want && shown) || !STICKERS[want || shown]) showPage(want);
       else if (want) await peelOut(want);
       else await stickBack(shown);
     } catch (e) { console.warn(e); showPage(want, true); if (group) hideSticker(false); cv.style.display = 'none'; }
